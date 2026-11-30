@@ -89,6 +89,7 @@
 * [waveform](http://www.bbc.co.uk/rd/blog/2013-10-audio-waveforms)
 * [gl-spectrum](https://github.com/amilajack/gl-spectrum)
 * [gl-spectrogram](https://github.com/audio-lab/gl-spectrogram)
+* [Audio Visualizer Online](https://audiovisualizeronline.com/) - 100% browser-local Web Audio & WebCodecs audio visualizer with spectrum, waveform, live mic, and offline video export.
 * [midi](https://github.com/AndrejHronco/midi-ports)
 * [ui components](https://github.com/amilajack/gs-ui-components)
 * [web audio controls](https://github.com/amilajack/webaudio-controls)
