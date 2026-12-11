@@ -4,6 +4,7 @@
 
 ## Analysis
 * [Web Audio Beat Detector](https://github.com/chrisguttandin/web-audio-beat-detector)
+* [Audio Latency Test](https://audiolatencytest.cc/) - Free browser-based Web Audio tool to measure Bluetooth headphone delay, A/V lip-sync offset in milliseconds, and stereo L/R channels.
 
 ## Computational Design Tools
 * [Thi.ng](https://github.com/thi-ng/)
