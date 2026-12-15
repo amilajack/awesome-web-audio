@@ -138,6 +138,7 @@
 * [Synth.fm](http://www.synth.fm)
 * [Monotron Synth](https://noisehack.com/monotron/)
 * [Monotron Synth's GitHub](https://github.com/zacharydenton/monotron)
+* [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free 8-track Web Audio API synthesizer, drum machine, and chord groovebox with multi-track `.mid` export and landscape Car/Tesla mode
 
 ## Audio Editors
 * [Soundbox](https://github.com/mbitsnbites/soundbox)
